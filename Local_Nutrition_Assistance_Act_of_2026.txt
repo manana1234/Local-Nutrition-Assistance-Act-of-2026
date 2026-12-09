@@ -1,0 +1,41 @@
+A BILL
+
+To transfer the Supplemental Nutrition Assistance Program from a federal program to a state and local program, and for other purposes.
+
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+This Act may be cited as the “Local Nutrition Assistance Act of 2026.”
+
+SEC. 2. FINDINGS.
+Congress finds the following:
+(1) The Supplemental Nutrition Assistance Program is currently authorized under the Food and Nutrition Act of 2008 and is predominantly funded by the Federal Government.
+(2) States and localities currently administer the program and are better positioned to tailor eligibility, benefit levels, and allowable food purchases to local conditions, costs of living, and priorities.
+(3) Transferring primary funding responsibility and program design authority to States and localities will improve accountability, reduce administrative complexity at the Federal level, and allow communities to determine the appropriate scope of nutrition assistance.
+
+SEC. 3. TRANSFER OF PROGRAM AUTHORITY AND FUNDING.
+(a) Repeal of Federal Benefit Funding. — Section 4 of the Food and Nutrition Act of 2008 (7 U.S.C. 2013) is amended by striking the provisions that authorize the Federal Government to issue benefits at Federal expense and inserting the following:
+“Benefits under this Act shall be provided solely from funds appropriated by the State or political subdivision of the State in which the household resides. No Federal funds shall be used to pay the cost of benefits after the effective date of this subsection.”
+
+(b) State and Local Administration. — Section 11 of the Food and Nutrition Act of 2008 (7 U.S.C. 2020) is amended to provide that each State shall have sole authority to—
+(1) establish eligibility criteria, including income thresholds, asset limits, and work requirements;
+(2) set benefit levels and household size adjustments;
+(3) define which foods and food products are eligible for purchase with program benefits, including the authority to restrict benefits to foods produced within the State or a designated multi-State region; and
+(4) administer the program through State or local agencies of its choosing.
+
+(c) Termination of Federal Matching for Benefits. — Any provision of the Food and Nutrition Act of 2008, or any other law, that requires or authorizes the Federal Government to pay all or a portion of the cost of benefits is repealed effective on the date specified in section 5.
+
+SEC. 4. TRANSITION AND WIND-DOWN OF FEDERAL ROLE.
+(a) Transition Period. — Beginning on the date of enactment and continuing through September 30, 2028, the Secretary of Agriculture shall continue to reimburse States for benefit costs at the rates in effect on the date of enactment, subject to available appropriations.
+(b) Phase-Down. — For fiscal years 2029 and 2030, Federal reimbursement for benefit costs shall not exceed 50 percent and 25 percent, respectively, of the amount that would have been reimbursed under the law in effect on the date of enactment.
+(c) Full Devolution. — Beginning October 1, 2030, no Federal funds shall be available for the payment of benefits. States and localities shall assume full financial responsibility.
+(d) Administrative Costs. — Beginning October 1, 2027, the Federal share of allowable administrative costs shall be zero. States may continue to use any remaining Federal administrative grants until expended.
+
+SEC. 5. EFFECTIVE DATE.
+Except as otherwise provided, the amendments made by this Act shall take effect on October 1, 2027.
+
+SEC. 6. CONFORMING AMENDMENTS.
+The Secretary of Agriculture shall, not later than 180 days after the date of enactment, submit to Congress a report identifying all statutory and regulatory provisions that must be amended or repealed to fully implement this Act, and shall issue such regulations as are necessary to carry out the transition.
+
+---
+This is model legislative language for discussion purposes. It would convert SNAP into a fully state- and locally funded and designed program after a multi-year transition, while giving States clear authority over eligibility rules and the definition of eligible foods (including the option to limit purchases to local products). Actual introduction and passage would require further drafting by legislative counsel, scoring by the Congressional Budget Office, and political negotiation.
